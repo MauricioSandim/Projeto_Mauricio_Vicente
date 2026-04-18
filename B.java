@@ -26,4 +26,8 @@ public class B {
         System.out.println("mb2");
     }
 
+    public void mb3(){
+        System.out.println("mb3");
+    }
+
 }
